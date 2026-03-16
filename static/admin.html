@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complaint Filter</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+    <div class="left-section">
+        <img class="for-mobile" src="logo.png" alt="DenizBank">
+    </div>
+    <div class="container">
+        <div class="right-section">
+            <h2>Hangi Kategorideki Şikayetleri Görmek İstersiniz</h2>
+            <form id="filterForm">
+                <div class="form-group">
+                    <label for="topicSubtopic">Konu / Alt Başlık</label>
+                    <select id="topicSubtopic" class="custom-select">
+                        <option value="Dijital Bankacılık/MobilDeniz">Dijital Bankacılık / MobilDeniz</option>
+                        <option value="Kartlar/Bireysel Kredi Kartları">Kartlar / Bireysel Kredi Kartları</option>
+                        <option value="Kartlar/Debit Kartlar">Kartlar / Debit Kartlar</option>
+                        <option value="Dijital Bankacılık/ATM">Dijital Bankacılık / ATM</option>
+                        <option value="Dijital Bankacılık/Internet Bankacılığı">Dijital Bankacılık / Internet Bankacılığı</option>
+                        <option value="Yatırım Ürünleri/Yatırım İşlemleri">Yatırım Ürünleri / Yatırım İşlemleri</option>
+                        <option value="Mevduat/Para Transferi">Mevduat / Para Transferi</option>
+                        <option value="Mevduat/Vadeli Mevduat">Mevduat / Vadeli Mevduat</option>
+                        <option value="Fraud Yönetimi/Hesap-Kart Bloke Kaldırma">Fraud Yönetimi / Hesap-Kart Bloke Kaldırma</option>
+                        <option value="Fraud Yönetimi/EFT-Havale-Teyit">Fraud Yönetimi / EFT-Havale-Teyit</option>
+                        <option value="Fraud Yönetimi/Dolandırıcılık-Bilgisi Dışı Şüpheli Hesap-Kart İşlemi">Fraud Yönetimi / Dolandırıcılık-Bilgisi Dışı Şüpheli Hesap-Kart İşlemi</option>
+                        <option value="Fraud Yönetimi/Bilgi-Belge Sahteciliği-Kayıp">Fraud Yönetimi / Bilgi-Belge Sahteciliği-Kayıp</option>
+                        <option value="Sigorta/Konut Sigortası">Sigorta / Konut Sigortası</option>
+                        <option value="Sigorta/Bireysel Kredi-Hayat Sigortası">Sigorta / Bireysel Kredi-Hayat Sigortası</option>
+                        <option value="Sigorta/Ferdi Kaza Sigortası">Sigorta / Ferdi Kaza Sigortası</option>
+                        <option value="Hizmet Kalitesi/Iletişim Kalitesi">Hizmet Kalitesi / İletişim Kalitesi</option>
+                    </select>
+                </div>
+                <button type="submit">Filter</button>
+            </form>
+            <div id="complaintsList"></div>
+        </div>
+    </div>
+    <div class="last-section">
+        <img class="for-mobile" src="bos-dumen.png" alt="DenizBank">
+    </div>
+    <script src="admin.js"></script>
+</body>
+</html>

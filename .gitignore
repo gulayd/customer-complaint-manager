@@ -1,0 +1,6 @@
+.env
+gerekli.txt
+__pycache__/
+.vscode/
+*.pdf
+.DS_Store

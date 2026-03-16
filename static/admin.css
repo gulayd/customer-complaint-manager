@@ -1,0 +1,243 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: rgba(190, 230, 247, 0.5); 
+    background: url('path_to_image.jpeg') repeat, linear-gradient(to bottom, #e0f7fa, #b2ebf2);
+    background-blend-mode: multiply;
+    background-size: cover;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+
+/* Şikayet Listesi İçin Yeni Tasarım */
+#complaintsList {
+    max-height: 300px; /* Maksimum yükseklik belirleyelim */
+    overflow-y: auto; /* Dikey kaydırma çubuğu ekleyelim */
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin-top: 20px;
+    background-color: #f9f9f9;
+}
+
+.complaint-item {
+    padding: 15px;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #a39b9b;
+}
+
+.complaint-item p {
+    margin: 5px 0;
+}
+
+.left-section {
+    position: absolute;
+    top: 1px;
+    left: 10px;
+    width: 270px;
+    height: 90px;
+    padding: 10px;
+    box-sizing: border-box;
+    z-index: 1;
+}
+
+.left-section img.for-mobile {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.last-section {
+    position: absolute;
+    bottom: 2px;
+    right: 2px;
+    width: 200px;
+    height: 200px;
+    z-index: 1;
+}
+
+.last-section img.for-mobile {
+    width: 80%;
+    height: auto;
+    display: block;
+    animation: spin 10s linear infinite;
+    transform-origin: center;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.container {
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    width: 90%;
+    max-width: 900px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.header {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.header h1 {
+    color: #432CA8;
+    font-size: 2.5em;
+    margin: 0;
+}
+
+.form-group {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 1.1em;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 1em;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 150px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    background-color: #432CA8;
+    color: white;
+    font-size: 1.2em;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+button:hover {
+    background-color: #2843E5;
+}
+
+.footer {
+    margin-top: 30px;
+    color: #777;
+    font-size: 0.9em;
+    text-align: center;
+}
+
+/* Şık Combobox Tasarımı */
+.select-container {
+    position: relative;
+    width: 100%;
+}
+
+.custom-select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    appearance: none;
+    background-color: #fff;
+    background-image: url('data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http://www.w3.org/2000/svg%22%20viewBox%3D%220%200%204%205%22%3E%3Cpath%20fill%3D%22%23432CA8%22%20d%3D%22M2%200L0%202h4L2%200zM2%205L0%203h4L2%205z%22/%3E%3C/svg%3E');
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    background-size: 16px; /* Oku küçültmek için boyutu belirledik */
+    font-size: 1em;
+    cursor: pointer;
+}
+
+.custom-select:focus {
+    outline: none;
+    border-color: #432CA8;
+    box-shadow: 0 0 5px rgba(67, 44, 168, 0.5);
+}
+
+@media (min-width: 768px) {
+    .container {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .left-section,
+    .right-section {
+        flex: 1;
+        padding: 20px;
+    }
+
+    .left-section {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .left-section img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .right-section {
+        padding: 20px;
+    }
+
+    .right-section h2 {
+        text-align: center;
+        margin-bottom: 20px;
+        color : #003172;
+    }
+
+    .form-group {
+        margin-bottom: 15px;
+    }
+
+    .form-group input,
+    .form-group textarea {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #ddd;
+        border-radius: 4px;
+        box-sizing: border-box;
+    }
+
+    button {
+        width: 100%;
+        padding: 10px;
+        border: none;
+        border-radius: 4px;
+        background-color: #003172;
+        color: white;
+        font-size: 16px;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background-color: #004B87;
+    }
+}

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Geri Bildirim</title>
+    <link rel="stylesheet" href="feedback_style.css">
+</head>
+<body>
+    <div class="left-section">
+        <img class="for-mobile" src="logo.png" alt="DenizBank">
+    </div>
+    <div class="container" id="geribildirim">
+        <div class="feedback-icon-container">
+            <img id="feedbackIcon" src="" alt="Feedback Icon">
+        </div>
+        <p id="feedbackMessage"></p>
+        <div id="extraInfo"></div>
+        <button id="newComplaintButton">Yeni Şikayet!</button>
+    </div>
+    <div class="last-section">
+        <img class="for-mobile" src="bos-dumen.png" alt="DenizBank">
+    </div>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const id = urlParams.get('id');
+            const status = urlParams.get('status');
+            const topic = urlParams.get('topic');
+            const subtopic = urlParams.get('subtopic');
+            
+            const feedbackMessage = document.getElementById('feedbackMessage');
+            const feedbackIcon = document.getElementById('feedbackIcon');
+            const extraInfo = document.getElementById('extraInfo');
+
+            if (status === 'valid') {
+                feedbackMessage.textContent = `#${id} numaralı şikayetiniz alınmıştır.`;
+                feedbackIcon.src = 'tik.jpg'; // Doğru ikonu
+                extraInfo.innerHTML = `Konu: ${topic}<br>Alt Başlık: ${subtopic}`;
+            } 
+            else {
+                feedbackMessage.textContent = `Şikayetiniz alınamamıştır.`;
+                feedbackIcon.src = 'carpi.jpg'; // Yanlış ikonu
+            }
+
+            document.getElementById('newComplaintButton').addEventListener('click', function() {
+                const fullname = urlParams.get('fullname');
+                const phone = urlParams.get('phone');
+                const address = urlParams.get('address');
+                
+                window.location.href = `index.html?fullname=${fullname}&phone=${phone}&address=${address}`;
+            });
+        });
+    </script>
+</body>
+</html>
