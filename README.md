@@ -10,10 +10,10 @@
 A platform that reads customer complaints uploaded in PDF format, analyzes them using **Azure Document Intelligence** and **Azure OpenAI** with RAG techniques to classify and extract complaint summaries and sentiment. Results are accessible through an admin and feedback panel.
 
 ## Demo
-*(Upload your demo video link here)*
+[*(Click to view demo video)*](https://drive.google.com/file/d/1CmkVsDDzfxdx_GxJqHC6z1BZMzhq0sU4/view?usp=sharing)
 
 ## Promotional Video
-*(Upload your promotional video link here)*
+[*(Click to view promotional video)*](https://drive.google.com/file/d/1VeOT94cpNnNEJTX8MFcC-ZfJPPRhTMpw/view?usp=sharing)
 
 ## Tech Stack
 - **Backend:** FastAPI, Python, SQLAlchemy
@@ -24,7 +24,7 @@ A platform that reads customer complaints uploaded in PDF format, analyzes them 
 ## Getting Started
 1. Clone the repository:
 ```bash
-   git clone https://github.com/gulayd/Monitoring-User-LLM-Interactions.git
+   git clone https://github.com/gulayd/customer-complaint-manager
 ```
 2. Install dependencies:
 ```bash
